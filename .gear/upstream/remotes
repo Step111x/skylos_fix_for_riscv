@@ -1,0 +1,3 @@
+[remote "upstream"]
+	url = https://github.com/duriantaco/skylos
+	fetch = +refs/heads/*:refs/remotes/origin/*
