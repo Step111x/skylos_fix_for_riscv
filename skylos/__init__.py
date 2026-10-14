@@ -1,3 +1,5 @@
+from . import _tsgrammars as _tsgrammars  # noqa: F401  (installs tree_sitter_* shims first)
+
 from importlib import metadata
 from pathlib import Path
 import re
