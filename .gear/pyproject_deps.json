@@ -1,0 +1,52 @@
+{
+ "sources": {
+  "metadata": {
+   "deps": [
+    "aiohttp>=3.14.0; extra == \"all\"",
+    "aiohttp>=3.14.0; extra == \"llm\"",
+    "ca9>=0.7.0",
+    "cryptography>=42; extra == \"all\"",
+    "cryptography>=42; extra == \"verdict\"",
+    "filelock>=4.2.1; extra == \"all\"",
+    "filelock>=4.2.1; extra == \"llm\"",
+    "inquirer>=3.1.0",
+    "keyring!=3.4.2,>=25.6.0",
+    "libcst>=1.8.2",
+    "litellm<1.107.0,>=1.84.0; extra == \"all\"",
+    "litellm<1.107.0,>=1.84.0; extra == \"llm\"",
+    "markdown-it-py>=2.2.0",
+    "mcp<2,>=1.0.0",
+    "networkx",
+    "packaging>=24.2",
+    "packaging>=24.2; extra == \"all\"",
+    "packaging>=24.2; extra == \"test\"",
+    "pyperclip",
+    "pytest>=9.0.2; extra == \"all\"",
+    "pytest>=9.0.2; extra == \"test\"",
+    "python-hcl2<9,>=8.1.4",
+    "pyyaml",
+    "requests",
+    "rich>=14.0.0",
+    "ruff>=0.15.0; extra == \"all\"",
+    "ruff>=0.15.0; extra == \"lint\"",
+    "textual>=1.0.0",
+    "tomli>=2.0.1; python_version < \"3.11\"",
+    "tree-sitter-dart-orchard<0.6,>=0.3.2; extra == \"all\"",
+    "tree-sitter-dart-orchard<0.6,>=0.3.2; extra == \"dart\"",
+    "tree-sitter-language-pack>=0.13.0",
+    "tree-sitter<0.27,>=0.25.2"
+   ],
+   "srctype": "metadata"
+  },
+  "pep517": {
+   "srctype": "pep517"
+  },
+  "pep518": {
+   "deps": [
+    "setuptools>=61.0",
+    "wheel"
+   ],
+   "srctype": "pep518"
+  }
+ }
+}

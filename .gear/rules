@@ -1,0 +1,4 @@
+tar: v@version@:. name=@name@-@version@ exclude=skylos/engines/go/skylos-go
+diff: v@version@:. . exclude=.gear name=@name@-@version@-alt.patch
+spec: .gear/skylos.spec
+copy: .gear/pyproject_deps.json
