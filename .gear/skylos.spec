@@ -6,7 +6,7 @@
 
 Name: python3-module-%pypi_name
 Version: 5.5.0
-Release: alt1
+Release: alt2
 
 Summary: Local-first PR scanner: dead code, security, secrets, quality, AI-code issues
 License: Apache-2.0
@@ -24,6 +24,10 @@ Patch: %name-%version-alt.patch
 
 BuildRequires(pre): rpm-build-pyproject
 BuildRequires(pre): rpm-build-golang
+# Disable the ALT PIE flag on riscv64 and use Go's internal linker.
+%ifarch riscv64
+%global golang_buildmode_pie %{nil}
+%endif
 %pyproject_builddeps_build
 %pyproject_runtimedeps_metadata
 
@@ -63,6 +67,7 @@ This package contains the native engine used for Go code analysis.
 %build
 %pyproject_build
 export GOPROXY=off
+export GOROOT=/usr/lib/golang
 export CGO_ENABLED=0
 export GOCACHE=%_builddir/.gocache
 cd %mod_name/engines/go
@@ -105,5 +110,8 @@ git add -A
 %_bindir/skylos-go
 
 %changelog
+* Mon Dec 21 2026 Fischev Stepan <fischevsm@basealt.ru> 5.5.0-alt2
+- Disable PIE for the riscv64 Go build.
+
 * Wed Nov 11 2026 Dmitry Mihalchenko <tascad@altlinux.org> 5.5.0-alt1
 - Initial build for ALT Sisyphus.
